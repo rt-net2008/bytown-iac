@@ -1,0 +1,4 @@
+Q1: Terraform noticed the container being destroyed and planned to recreate it, because it was told to manage a specific number of instances in the code. Because of that, you must change the code in order for Terraform to apply those changes.
+Q2: `terraform.tfstate` is not committed because it contains state information specific to a machine.
+Q3: Terraform is a tool used for building infrastructure, and Ansible automates things like configuration on that infrastructure.
+Q4: The cloud provider is responsible for securing infrastructure, and you are responsible for user data and applications.
